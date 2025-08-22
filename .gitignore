@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Editor/IDE specific files
+.idea/  # PyCharm
+.vscode/ # VS Code
+*.sublime-project
+*.sublime-workspace
+
+# Operating system files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Test and coverage reports
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Database files
+db.sqlite3 # Django default
+*.db # Generic database files
+
+# Configuration files (if not meant for version control)
+local_settings.py
+config.ini
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
